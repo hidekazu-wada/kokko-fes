@@ -32,7 +32,7 @@ export default defineConfig({
   // メディアクエリが新しい書き方になる。古い iPhone で崩れないよう、Astro 5（Vite 6）のときの対象に戻す
   vite: {
     build: {
-      cssTarget: ['chrome87', 'edge88', 'firefox78', 'safari14']
+      cssTarget: ['chrome88', 'edge88', 'firefox78', 'safari14']
     }
   },
 
