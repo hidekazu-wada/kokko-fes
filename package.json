@@ -11,12 +11,12 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",
     "astro": "^7.4.13",
-    "sass": "^1.108.2",
+    "sass": "^2.3.0",
     "sharp": "^0.35.5",
-    "swiper": "^12.1.2"
+    "swiper": "^14.5.0"
   },
   "devDependencies": {
-    "prettier-plugin-astro": "^0.14.1"
+    "prettier-plugin-astro": "^1.1.2"
   },
   "overrides": {
     "svgo": {
